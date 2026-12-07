@@ -1,36 +1,37 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Subhadip Pahari — Full-Stack Software Engineer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subhadip Pahari — Senior Software Engineer</title>
+  <meta name="description" content="Senior Full-Stack Software Engineer with 13 years building scalable web applications, AI/ML projects and LLM apps.">
 
-  <meta name="description" content="Full-Stack Software Development Engineer (11+ years). Microservices, cloud, React/Next.js, Spring Boot, Node.js, Python, Kafka, Kubernetes. Impact: throughput +75%, latency -58%, uptime 99.95%." />
-  <meta name="theme-color" content="#0b0f19" />
+  <meta property="og:title" content="Subhadip Pahari — Senior Software Engineer">
+  <meta property="og:description" content="13 years building scalable web applications, AI/ML projects and LLM apps.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://subhadip1203.github.io/">
+  <meta property="og:image" content="https://subhadip1203.github.io/assets/img/profile.jpeg">
+  <link rel="icon" href="favicon.ico">
 
-  <!-- OpenGraph -->
-  <meta property="og:title" content="Subhadip Pahari — Full-Stack Software Engineer" />
-  <meta property="og:description" content="Microservices • Cloud • React/Next.js • Spring Boot • Node.js • Python • Kafka • Kubernetes" />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/img/og-image.png" />
-
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
 
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>
+    // Apply a saved theme before first paint
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 
-  <!-- Structured data -->
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"Person",
-    "name":"Subhadip Pahari",
-    "jobTitle":"Full-Stack Software Development Engineer",
-    "url":"https://subhadip1203.github.io/",
-    "email":"mailto:subhadip1203dev@gmail.com",
-    "sameAs":[
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Subhadip Pahari",
+    "jobTitle": "Senior Software Engineer",
+    "url": "https://subhadip1203.github.io/",
+    "email": "mailto:subhadip1203dev@gmail.com",
+    "sameAs": [
       "https://www.linkedin.com/in/subhadip-pahari/",
       "https://github.com/subhadip1203"
     ]
@@ -39,405 +40,392 @@
 </head>
 
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Home">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">Subhadip Pahari</span>
-      </a>
-
-      <nav class="nav" aria-label="Primary">
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#main">subhadip<span>.pahari</span></a>
+      <nav aria-label="Primary">
+        <a href="#trace">Experience</a>
+        <a href="#impact">Impact</a>
+        <a href="#stack">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#certs">Certifications</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="#contact">Contact</a>
       </nav>
-
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
-        <span class="theme-icon" aria-hidden="true">☾</span>
-      </button>
+      <button type="button" id="theme" class="btn small">Theme</button>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="kicker">Full-Stack Software Development Engineer • 11+ years</p>
 
-          <h1>
-            Building fast, reliable systems —
-            <span class="accent">microservices, cloud, and modern web apps</span>.
-          </h1>
-
-          <p class="lead">
-            I build scalable web platforms and data-heavy backend systems with measurable impact:
-            throughput, latency, reliability, and cost. I work across React/Next.js, Node.js,
-            Spring Boot, Python (Django/FastAPI), Kafka, and Kubernetes.
+    <section class="hero wrap">
+      <div>
+        <div class="employers">
+          <p><span>Now at</span><b><img src="assets/img/logos/google.svg" alt="" width="256" height="262">Google</b></p>
+          <p>
+            <span>Previously</span>
+            <b><img src="assets/img/logos/walmart.svg" alt="" width="24" height="24">Walmart</b>
+            <b><img class="wide" src="assets/img/logos/mastercard.svg" alt="" width="32" height="20">Mastercard</b>
+            <b><img src="assets/img/logos/paypal.svg" alt="" width="256" height="302">PayPal</b>
           </p>
-
-          <div class="hero-actions">
-            <a class="btn primary" href="#projects">View Projects</a>
-            <a class="btn" href="assets/resume/subhadip_SDE_resume.pdf" target="_blank" rel="noopener">Download Resume</a>
-            <a class="btn ghost" href="mailto:subhadip1203dev@gmail.com">Email</a>
-          </div>
-
-          <div class="quick-links">
-            <a href="https://www.linkedin.com/in/subhadip-pahari/" target="_blank" rel="noopener">LinkedIn</a>
-            <span aria-hidden="true">•</span>
-            <a href="https://github.com/subhadip1203" target="_blank" rel="noopener">GitHub</a>
-            <span aria-hidden="true">•</span>
-            <a href="mailto:subhadip1203dev@gmail.com">subhadip1203dev@gmail.com</a>
-          </div>
         </div>
-
-        <div class="hero-card" role="region" aria-label="Profile and impact highlights">
-          <div class="profile">
-            <img src="assets/img/profile.jpeg" alt="Portrait of Subhadip Pahari" loading="lazy">
-            <div>
-              <div class="profile-name">Subhadip Pahari</div>
-              <div class="profile-role">Full-Stack SDE • Microservices/Cloud</div>
-            </div>
-          </div>
-
-          <div class="impact-grid">
-            <div class="impact">
-              <div class="impact-num">400→700 TPS</div>
-              <div class="impact-label">+75% throughput</div>
-              <div class="impact-note">Kubernetes microservices migration</div>
-            </div>
-            <div class="impact">
-              <div class="impact-num">600ms→250ms</div>
-              <div class="impact-label">-58% latency</div>
-              <div class="impact-note">API performance + caching</div>
-            </div>
-            <div class="impact">
-              <div class="impact-num">99.95%</div>
-              <div class="impact-label">Uptime</div>
-              <div class="impact-note">Monitoring + faster recovery</div>
-            </div>
-            <div class="impact">
-              <div class="impact-num">36M+</div>
-              <div class="impact-label">Daily users</div>
-              <div class="impact-note">Large-scale platform operations</div>
-            </div>
-          </div>
-
-          <div class="stack-row" aria-label="Primary stack">
-            <span class="tag">React / Next.js</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Spring Boot</span>
-            <span class="tag">Python</span>
-            <span class="tag">Kafka</span>
-            <span class="tag">Kubernetes</span>
-          </div>
+        <h1>Subhadip<br>Pahari</h1>
+        <p class="lead">
+          Full-stack engineer with <strong>13 years</strong> of experience building scalable web applications, AI/ML projects and LLM apps.
+          I work on microservices architecture, cloud infrastructure, CI/CD and testing,
+          and deliver high-performance, reliable systems.
+        </p>
+        <div class="actions">
+          <a class="btn solid" href="assets/resume/Int_Subhadip_India_SDE_13Y.pdf" target="_blank" rel="noopener">Download résumé</a>
+          <a class="btn" href="mailto:subhadip1203dev@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/subhadip1203" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/subhadip-pahari/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
+        <p class="note">Visa sponsorship required to work.</p>
       </div>
+
+      <figure class="portrait">
+        <img src="assets/img/profile.jpeg" alt="Subhadip Pahari" width="460" height="460">
+        <figcaption>
+          <span><b>200 OK</b></span>
+          <span>uptime: since 1993</span>
+        </figcaption>
+      </figure>
     </section>
 
-    <!-- FEATURED PROJECTS -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <h2>Featured Work</h2>
-          <p class="muted">Production case studies (company work) + open-source projects.</p>
-        </div>
-
-        <div class="cards">
-          <!-- Lykas -->
-          <article class="card">
-            <div class="card-top">
-              <h3>Microservices Migration & Multi-Cloud Architecture</h3>
-              <p class="muted">Architect • Kubernetes • Docker • Redis • Kafka • AWS/GCP/Linode</p>
-            </div>
-            <p>
-              Led migration from monolith to microservices. Improved throughput by <b>75%</b> (400→700 TPS) and reduced
-              latency by <b>58%</b> (600ms→250ms). Designed multi-cloud autoscaling to reduce hosting cost by <b>20%</b>.
-              Set up monitoring to maintain <b>99.95% uptime</b> and reduce recovery time.
-            </p>
-            <div class="card-actions">
-              <span class="pill">Private • details on request</span>
-            </div>
-          </article>
-
-          <!-- Walmart -->
-          <article class="card">
-            <div class="card-top">
-              <h3>Ad-tech Digital Signage Platform Improvements</h3>
-              <p class="muted">Senior SDE • React • Backend architecture • Caching</p>
-            </div>
-            <p>
-              Enhanced digital signage system, improving display management efficiency by <b>30%</b>.
-              Supported a system with <b>36M+ daily users</b> and <b>300M+ API calls</b>.
-              Revamped backend (+40% robustness) and reduced roundtrip time by <b>35%</b> using caching.
-            </p>
-            <div class="card-actions">
-              <span class="pill">Private • details on request</span>
-            </div>
-          </article>
-
-          <!-- Mastercard -->
-          <article class="card">
-            <div class="card-top">
-              <h3>Shoppers Intelligence Data Streaming</h3>
-              <p class="muted">Senior SDE • Spring Boot • Kafka • Analytics</p>
-            </div>
-            <p>
-              Worked with <b>50+ TB</b> data pipelines to generate insights. Implemented Kafka streaming with Snappy compression,
-              boosting data transfer efficiency by <b>75%</b>. Improved Spring Boot APIs powering a React UI and strengthened
-              deployment/security documentation.
-            </p>
-            <div class="card-actions">
-              <span class="pill">Private • details on request</span>
-            </div>
-          </article>
-
-          <!-- Open source -->
-          <article class="card">
-            <div class="card-top">
-              <h3>API Gateway / Reverse Proxy</h3>
-              <p class="muted">Open-source • Routing • Proxying • Extensible middleware</p>
-            </div>
-            <p>
-              Reverse proxy / gateway project showcasing routing, request forwarding, and middleware patterns.
-              (Great for system design + observability additions like metrics/logging/tracing.)
-            </p>
-            <div class="card-actions">
-              <a class="btn small" href="https://github.com/subhadip1203/reverser_proxy_go" target="_blank" rel="noopener">GitHub</a>
-              <span class="pill">Ongoing</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-top">
-              <h3>JWT Implementations</h3>
-              <p class="muted">Open-source • Python / PHP / Node.js</p>
-            </div>
-            <p>JWT signing + verification implementations across languages.</p>
-            <div class="card-actions">
-              <a class="btn small" href="https://github.com/subhadip1203/jwt" target="_blank" rel="noopener">GitHub</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-top">
-              <h3>JavaScript Input Validator</h3>
-              <p class="muted">Open-source • Node.js • Framework-agnostic</p>
-            </div>
-            <p>Framework-agnostic input validation utility for Node.js services.</p>
-            <div class="card-actions">
-              <a class="btn small" href="https://github.com/subhadip1203/input-validator" target="_blank" rel="noopener">GitHub</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-head">
-          <h2>Experience</h2>
-          <p class="muted">Impact-first highlights (full details in resume).</p>
-        </div>
-
-        <div class="timeline">
-          <div class="job">
-            <div class="job-head">
-              <h3>Senior Software Engineer — Mastercard</h3>
-              <div class="job-meta">Pune, India • 08/2025 — 01/2026</div>
-            </div>
-            <ul>
-              <li>Handled <b>50+ TB</b> of data for the Shoppers-Intelligence team.</li>
-              <li>Implemented Kafka streaming with Snappy compression (<b>+75%</b> transfer efficiency).</li>
-              <li>Improved Spring Boot APIs to aggregate data powering a React web UI.</li>
-            </ul>
-          </div>
-
-          <div class="job">
-            <div class="job-head">
-              <h3>Senior Software Engineer — Walmart Inc.</h3>
-              <div class="job-meta">Bentonville, USA • 02/2025 — 04/2025</div>
-            </div>
-            <ul>
-              <li>Enhanced digital signage platform: <b>+30%</b> display management efficiency.</li>
-              <li>Supported <b>36M+ daily users</b> and <b>300M+ API calls</b>.</li>
-              <li>Reduced RTT by <b>35%</b> with caching; improved robustness by <b>40%</b> under load.</li>
-            </ul>
-          </div>
-
-          <div class="job">
-            <div class="job-head">
-              <h3>Senior Software Engineer (Architect) — Lykas Inc.</h3>
-              <div class="job-meta">San Francisco, USA • 02/2024 — 02/2025</div>
-            </div>
-            <ul>
-              <li>Monolith → microservices (K8s + Docker): <b>+75%</b> throughput, <b>-58%</b> latency.</li>
-              <li>Multi-cloud autoscaling reduced hosting cost by <b>20%</b>.</li>
-              <li>Prometheus + Grafana: <b>99.95% uptime</b>, recovery time reduced by <b>80%</b>.</li>
-            </ul>
-          </div>
-
-          <details class="more">
-            <summary>Show earlier roles</summary>
-
-            <div class="job">
-              <div class="job-head">
-                <h3>Software Engineer — CSU Fullerton</h3>
-                <div class="job-meta">Fullerton, USA • 10/2022 — 12/2023</div>
-              </div>
-              <ul>
-                <li>Built ServiceNow applications + workflows and integrated third-party services.</li>
-                <li>Built campus map mobile app (iOS/Android) for <b>30,000+</b> students.</li>
-              </ul>
-            </div>
-
-            <div class="job">
-              <div class="job-head">
-                <h3>Full-Stack Developer — Spak Engineering</h3>
-                <div class="job-meta">Bangalore, India • 09/2021 — 08/2022</div>
-              </div>
-              <ul>
-                <li>Scaled concurrency <b>1,000 → 10,000</b> users and improved DB time <b>5s → 200ms</b>.</li>
-                <li>Raised E2E test coverage to <b>95%</b>, reducing high-severity bugs by <b>80%</b>.</li>
-              </ul>
-            </div>
-
-            <div class="job">
-              <div class="job-head">
-                <h3>Product Engineer — Novelship</h3>
-                <div class="job-meta">Singapore • 05/2021 — 09/2021</div>
-              </div>
-              <ul>
-                <li>Built REST APIs and 80+ reusable React components; improved load times and reliability.</li>
-                <li>Maintained scalability for <b>3M</b> daily API calls with <b>99.9%</b> uptime.</li>
-              </ul>
-            </div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head">
-          <h2>Skills</h2>
-          <p class="muted">What I use most in production.</p>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-block">
-            <h3>Core</h3>
-            <div class="chips">
-              <span class="chip">Microservices</span>
-              <span class="chip">System Design</span>
-              <span class="chip">API Design</span>
-              <span class="chip">Performance</span>
-              <span class="chip">Reliability</span>
-              <span class="chip">Security</span>
-            </div>
-          </div>
-
-          <div class="skill-block">
-            <h3>Frontend</h3>
-            <div class="chips">
-              <span class="chip">React</span>
-              <span class="chip">Next.js</span>
-              <span class="chip">TypeScript</span>
-              <span class="chip">Redux</span>
-              <span class="chip">Angular</span>
-              <span class="chip">Vue</span>
-              <span class="chip">React Native</span>
-            </div>
-          </div>
-
-          <div class="skill-block">
-            <h3>Backend</h3>
-            <div class="chips">
-              <span class="chip">Spring Boot</span>
-              <span class="chip">Node.js</span>
-              <span class="chip">Python (Django/FastAPI)</span>
-              <span class="chip">Go</span>
-              <span class="chip">Kafka</span>
-            </div>
-          </div>
-
-          <div class="skill-block">
-            <h3>Data / DevOps</h3>
-            <div class="chips">
-              <span class="chip">PostgreSQL</span>
-              <span class="chip">MySQL</span>
-              <span class="chip">MongoDB</span>
-              <span class="chip">Redis</span>
-              <span class="chip">Docker</span>
-              <span class="chip">Kubernetes</span>
-              <span class="chip">Terraform</span>
-              <span class="chip">CI/CD</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CERTS + EDU -->
-    <section class="section" id="certs">
-      <div class="container">
-        <div class="section-head">
-          <h2>Certifications & Education</h2>
-        </div>
-
-        <div class="two-col">
-          <div class="panel">
-            <h3>Certifications</h3>
-            <ul class="list">
-              <!-- NOTE: your resume says "View Certificate" but does not include the URL.
-                   Replace the href with your public credential URL (Credly / Google Cloud Skills Boost). -->
-              <li><a href="https://www.credly.com/badges/7b156ba2-0629-4689-a91e-9cae23384447/public_url" target="_blank"  class="link">Google Professional Cloud Architect — View Certificate</a></li>
-              <li><a href="https://www.credly.com/badges/872e665e-400d-49f2-8052-6dd255f30904/public_url" target="_blank"  class="link">AWS Solutions Architect – Associate — View Certificate</a></li>
-            </ul>
-          </div>
-
-          <div class="panel">
-            <h3>Education</h3>
-            <ul class="list">
-              <li>
-                <b>M.S. Software Engineering</b> — California State University, Fullerton
-                <span class="muted">(08/2022 — 12/2023)</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="container contact-card">
+    <!-- EXPERIENCE: --s and --e are months counted from Jan 2014 (formula at the top of styles.css) -->
+    <section class="wrap block" id="trace">
+      <div class="head">
         <div>
-          <h2>Contact</h2>
-          <p class="muted">
-            Best way to reach me is email. I can share deeper case studies privately (architecture, benchmarks, diagrams).
-          </p>
+          <h2>Career trace</h2>
+          <p>Every role is a span on one timeline. Select a row to open it.</p>
         </div>
-        <div class="contact-actions">
-          <a class="btn primary" href="mailto:subhadip1203dev@gmail.com">subhadip1203dev@gmail.com</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/subhadip-pahari/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn ghost" href="https://github.com/subhadip1203" target="_blank" rel="noopener">GitHub</a>
+        <button type="button" id="expand" class="btn small" aria-pressed="false">Expand all</button>
+      </div>
+
+      <div class="trace">
+        <div class="axis" aria-hidden="true">
+          <div></div>
+          <div class="ticks">
+            <span style="--s:0">2014</span>
+            <span style="--s:24">2016</span>
+            <span style="--s:48">2018</span>
+            <span style="--s:72">2020</span>
+            <span style="--s:96">2022</span>
+            <span style="--s:120">2024</span>
+            <span style="--s:144">2026</span>
+          </div>
         </div>
+
+        <details class="span live" open>
+          <summary>
+            <span class="who"><b>Google</b><small>Senior Software Engineer</small></span>
+            <span class="lane"><i style="--s:151;--e:156"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">08/2026 – Present · Hyderabad, India</p>
+            <ul>
+              <li>Revamped a user-facing Google application serving billions of users, reducing server load by 5%.</li>
+              <li>Drove the system agent that simplifies user communication from build to launch, lifting monthly engagement by 7%.</li>
+              <li>Delivered features end to end across Google user and product systems, resolving cross-team dependencies.</li>
+              <li>Mentored 6 engineers on system design and codebase best practices; reviewed design docs and code for the team.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>PayPal</b><small>Senior Software Engineer</small></span>
+            <span class="lane"><i style="--s:144;--e:148"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">01/2026 – 04/2026 · Chennai, India</p>
+            <ul>
+              <li>Built PayPal’s modern checkout flow as a full-stack engineer, replacing the legacy checkout experience.</li>
+              <li>Led checkout design reviews, converting PRDs into HLDs and aligning engineering, product, and QA on scope.</li>
+              <li>Rolled out new checkout to 5% of users in Canada, Europe, Australia, and Asia, gating each phase on launch KPIs.</li>
+              <li>Owned end-to-end testing for new modules, raising release confidence for each rollout phase.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>Mastercard</b><small>Senior Software Engineer</small></span>
+            <span class="lane"><i style="--s:139;--e:145"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">08/2025 – 01/2026 · Pune, India</p>
+            <ul>
+              <li>Turned 50+ TB of data into actionable insights for Shoppers-Intelligence management, informing business decisions.</li>
+              <li>Implemented Kafka streaming with Snappy compression, boosting data transfer efficiency by 75%.</li>
+              <li>Improved backend APIs to aggregate data points powering the React web dashboard.</li>
+              <li>Authored deployment, security-certificate, and pipeline docs, then used them to onboard and mentor 5 engineers.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>Walmart</b><small>Senior Software Engineer</small></span>
+            <span class="lane"><i style="--s:133;--e:136"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">02/2025 – 04/2025 · Bentonville, USA</p>
+            <ul>
+              <li>Worked with ad-tech stakeholders to enhance digital signage, improving display management efficiency by 30%.</li>
+              <li>Revamped backend architecture for 36M+ daily users and 300M+ API calls, raising robustness 40% under high load.</li>
+              <li>Upgraded two React frontend modules, improving usability by 25% and speeding initial rendering.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>Lykas Inc.</b><small>Senior Engineer – Architect, Team Lead</small></span>
+            <span class="lane"><i style="--s:121;--e:134"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">02/2024 – 02/2025 · San Francisco, USA</p>
+            <ul>
+              <li>Managed a team of 10 engineers, running sprint planning, task allocation, and weekly 1:1s.</li>
+              <li>Defined the monolith-to-microservices roadmap with leadership, then led its delivery on Kubernetes and Docker.</li>
+              <li>Raised throughput 75% (400 → 700 TPS) and cut latency 58% (600ms → 250ms) through the migration.</li>
+              <li>Interviewed 100+ engineers and set up code review standards and architecture review processes.</li>
+              <li>Owned multi-cloud architecture across GCP, AWS, and Linode, using auto-scaling to cut hosting costs by 20%.</li>
+              <li>Set up Prometheus/Grafana monitoring and led incident response, cutting MTTR 80% and sustaining 99.95% uptime.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>CSU Fullerton</b><small>Software Engineer (Student Assistant)</small></span>
+            <span class="lane"><i style="--s:105;--e:120"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">10/2022 – 12/2023 · Fullerton, USA</p>
+            <ul>
+              <li>Gathered department requirements and shipped 5 ServiceNow apps (Catalog Items, workflows).</li>
+              <li>Built a campus map mobile app (iOS/Android) for 30,000+ students using Google Maps API and Apple MapKit.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span study">
+          <summary>
+            <span class="who"><b>M.S. Software Engineering</b><small>Education</small></span>
+            <span class="lane"><i style="--s:103;--e:120"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">08/2022 – 12/2023 · California State University, Fullerton, USA</p>
+            <p>Master of Science in Software Engineering.</p>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>Spak Engineering</b><small>Full-Stack Developer, Team Lead</small></span>
+            <span class="lane"><i style="--s:92;--e:104"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">09/2021 – 08/2022 · Bangalore, India</p>
+            <ul>
+              <li>Led a 5-person team building EdTech products, scaling concurrency from 1,000 to 10,000 users in 6 months.</li>
+              <li>Managed day-to-day delivery: sprint planning, estimation, task allocation, code reviews, and mentored 4 developers.</li>
+              <li>Served as main technical contact for stakeholders, turning feature requests into prioritized sprint backlogs.</li>
+              <li>Implemented MySQL clustering and query optimization, cutting query times from 5s to 200ms.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>Novelship</b><small>Product Engineer</small></span>
+            <span class="lane"><i style="--s:88;--e:93"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">05/2021 – 09/2021 · Singapore</p>
+            <ul>
+              <li>Developed 20+ REST APIs and modernized 10 with error handling, reducing error rates from 5% to 1%.</li>
+              <li>Created 80+ reusable React components with lazy loading, cutting page load times by 40%.</li>
+              <li>Raised backend test coverage from 70% to 90%, halving production incidents.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>Augustus89</b><small>Senior Software Engineer</small></span>
+            <span class="lane"><i style="--s:82;--e:88"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">11/2020 – 04/2021 · Gurugram, India</p>
+            <ul>
+              <li>Led A/B testing end to end, defining hypotheses and metrics with stakeholders, lifting monthly engagement by 15%.</li>
+              <li>Implemented AES-256 encryption for 50,000+ daily transactions, reducing security vulnerabilities by 70%.</li>
+              <li>Optimized DynamoDB queries for transaction data, reducing read latency by 30%.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>1101 Tech</b><small>Software Engineer</small></span>
+            <span class="lane"><i style="--s:57;--e:82"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">10/2018 – 10/2020 · Gurugram, India</p>
+            <ul>
+              <li>Led a 3-developer monolith-to-microservices refactor, tripling release frequency and reducing rollbacks.</li>
+              <li>Defined service boundaries and coding conventions for the new microservices.</li>
+              <li>Optimized HR management system queries with indexing, reducing latency by 20% (1s → 800ms).</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="span">
+          <summary>
+            <span class="who"><b>Kahuna Homes</b><small>Software Engineer</small></span>
+            <span class="lane"><i style="--s:7;--e:57"></i></span>
+          </summary>
+          <div class="body">
+            <p class="meta">08/2014 – 09/2018 · Mumbai, India</p>
+            <ul>
+              <li>Built a full-stack MERN HR app with Docker and authentication, cutting HR paperwork by 70%.</li>
+              <li>Deployed AWS applications with load balancers, maintaining 99.9% uptime during peak usage.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap block" id="impact">
+      <div class="head">
+        <div>
+          <h2>Before and after</h2>
+          <p>Measured changes from systems I worked on.</p>
+        </div>
+      </div>
+      <div class="diffs">
+        <article class="diff">
+          <h3>Latency</h3>
+          <p><del>600ms</del><ins>250ms</ins></p>
+          <small>Lykas · microservices migration</small>
+        </article>
+        <article class="diff">
+          <h3>Throughput</h3>
+          <p><del>400 TPS</del><ins>700 TPS</ins></p>
+          <small>Lykas · Kubernetes</small>
+        </article>
+        <article class="diff">
+          <h3>Query time</h3>
+          <p><del>5s</del><ins>200ms</ins></p>
+          <small>Spak · MySQL clustering</small>
+        </article>
+        <article class="diff">
+          <h3>Concurrent users</h3>
+          <p><del>1,000</del><ins>10,000</ins></p>
+          <small>Spak · EdTech products</small>
+        </article>
+        <article class="diff">
+          <h3>API error rate</h3>
+          <p><del>5%</del><ins>1%</ins></p>
+          <small>Novelship · REST APIs</small>
+        </article>
+        <article class="diff">
+          <h3>Test coverage</h3>
+          <p><del>70%</del><ins>90%</ins></p>
+          <small>Novelship · backend</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap block" id="stack">
+      <div class="head">
+        <div>
+          <h2>Skills</h2>
+          <p>The stack, layer by layer.</p>
+        </div>
+      </div>
+      <dl class="stack">
+        <div class="ai"><dt>AI / ML</dt><dd>LLMs, Local LLMs (Gemma 4, Qwen), LangChain, LangGraph, AI Agents, RAG, LLM Evals, Agent Harness</dd></div>
+        <div class="ai"><dt>AI tooling</dt><dd>MCP, Prompt Engineering, Vector DBs (pgvector, Pinecone), Hugging Face, Ollama, vLLM, LoRA Fine-tuning</dd></div>
+        <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, Go, PHP, C, C++, HTML5, CSS3</dd></div>
+        <div><dt>Frontend</dt><dd>React.js, Redux.js, Next.js, React Native, Angular, Vue.js, Nuxt.js, Tailwind, Bootstrap</dd></div>
+        <div><dt>Backend</dt><dd>Django, FastAPI, Node.js, Express.js, Java Spring Boot, Hibernate, Spring Data, Go Echo, Fiber</dd></div>
+        <div><dt>Databases</dt><dd>MySQL, PostgreSQL, MongoDB, Redis, DynamoDB, Cloud Spanner, Firebase Database</dd></div>
+        <div><dt>Testing</dt><dd>Jest, React Testing Library, Selenium, Cypress, JUnit, Postman</dd></div>
+        <div><dt>Tools</dt><dd>Kafka, RabbitMQ, API Gateway, Load Balancers, Git, Jira, Agile (Scrum, XP)</dd></div>
+        <div><dt>DevOps</dt><dd>CI/CD (Jenkins, GitHub Actions, GitLab CI), Terraform, Ansible, Docker, Kubernetes, Helm charts</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap block" id="projects">
+      <div class="head">
+        <div>
+          <h2>Open source</h2>
+          <p>Code you can read on GitHub.</p>
+        </div>
+      </div>
+      <div class="cards">
+        <a class="card" href="https://github.com/subhadip1203/reverser_proxy_go" target="_blank" rel="noopener">
+          <h3>API gateway / reverse proxy</h3>
+          <p>Routing, request forwarding and middleware patterns in Go.</p>
+          <small>reverser_proxy_go ↗</small>
+        </a>
+        <a class="card" href="https://github.com/subhadip1203/jwt" target="_blank" rel="noopener">
+          <h3>JWT implementations</h3>
+          <p>Signing and verification in Python, PHP and Node.js.</p>
+          <small>jwt ↗</small>
+        </a>
+        <a class="card" href="https://github.com/subhadip1203/input-validator" target="_blank" rel="noopener">
+          <h3>Input validator</h3>
+          <p>Framework-agnostic input validation for Node.js services.</p>
+          <small>input-validator ↗</small>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap block" id="credentials">
+      <div class="head">
+        <div>
+          <h2>Certifications and education</h2>
+        </div>
+      </div>
+      <div class="cards">
+        <a class="card" href="https://www.credly.com/badges/7b156ba2-0629-4689-a91e-9cae23384447/public_url" target="_blank" rel="noopener">
+          <h3>Google Professional Cloud Architect</h3>
+          <small>View certificate ↗</small>
+        </a>
+        <a class="card" href="https://www.credly.com/badges/872e665e-400d-49f2-8052-6dd255f30904/public_url" target="_blank" rel="noopener">
+          <h3>AWS Solutions Architect – Associate</h3>
+          <small>View certificate ↗</small>
+        </a>
+        <div class="card">
+          <h3>M.S. Software Engineering</h3>
+          <p>California State University, Fullerton</p>
+          <small>2022 – 2023</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block" id="contact">
+      <div class="contact">
+        <h2>Let’s talk.</h2>
+        <a class="mail" href="mailto:subhadip1203dev@gmail.com">subhadip1203dev@gmail.com</a>
+        <p>
+          <a href="tel:+919239606487">+91 92396 06487</a>
+          <a href="https://github.com/subhadip1203" target="_blank" rel="noopener">github.com/subhadip1203</a>
+          <a href="https://www.linkedin.com/in/subhadip-pahari/" target="_blank" rel="noopener">linkedin.com/in/subhadip-pahari</a>
+        </p>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <small>© <span id="year"></span> Subhadip Pahari</small>
-      <a href="#top">Back to top ↑</a>
-    </div>
+  <footer class="wrap">
+    <small>© <span id="year">2026</span> Subhadip Pahari</small>
+    <a href="#main">Back to top ↑</a>
   </footer>
 
   <script src="assets/js/main.js"></script>
